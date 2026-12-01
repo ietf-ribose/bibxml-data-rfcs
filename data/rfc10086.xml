@@ -1,0 +1,27 @@
+<reference anchor="RFC10086" target="https://www.rfc-editor.org/info/rfc10086">
+  <front>
+    <title>Adaptive Subscription to YANG Notifications</title>
+    <seriesInfo name="DOI" value="10.17487/RFC10086"/>
+    <seriesInfo name="RFC" value="10086"/>
+    <seriesInfo name="IETF"/>
+    <author initials="Q." surname="Wu" fullname="Q. Wu"/>
+    <author initials="P." surname="Liu" fullname="P. Liu"/>
+    <author initials="Q." surname="Ma" fullname="Q. Ma"/>
+    <author initials="W." surname="Wang" fullname="W. Wang"/>
+    <author initials="Z." surname="Niu" fullname="Z. Niu"/>
+    <author>
+      <organization>RFC Publisher</organization>
+    </author>
+    <author>
+      <organization>RFC Series</organization>
+    </author>
+    <date month="November" year="2026"/>
+    <workgroup>Network Configuration</workgroup>
+    <keyword>adaptive subscription</keyword>
+    <keyword>telemetry</keyword>
+    <keyword>YANG-Push</keyword>
+    <abstract>
+      <t>This document defines an experimental mechanism and its companion YANG data model to enable adaptive subscriptions to YANG notifications. The publisher can dynamically adjust the periodic update interval based on the evaluation of preconfigured conditions (e.g., thresholds or expressions). This allows for finer-grained telemetry by increasing update frequency when certain criteria are met and reducing it otherwise.</t>
+    </abstract>
+  </front>
+</reference>
