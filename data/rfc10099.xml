@@ -1,0 +1,28 @@
+<reference anchor="RFC10099" target="https://www.rfc-editor.org/info/rfc10099">
+  <front>
+    <title>YANG Metadata Annotation for the Immutable Flag</title>
+    <seriesInfo name="DOI" value="10.17487/RFC10099"/>
+    <seriesInfo name="RFC" value="10099"/>
+    <seriesInfo name="IETF"/>
+    <author initials="Q." surname="Ma" fullname="Q. Ma" role="editor"/>
+    <author initials="Q." surname="Wu" fullname="Q. Wu"/>
+    <author initials="B." surname="Lengyel" fullname="B. Lengyel" role="editor"/>
+    <author initials="H." surname="Li" fullname="H. Li"/>
+    <author>
+      <organization>RFC Publisher</organization>
+    </author>
+    <author>
+      <organization>RFC Series</organization>
+    </author>
+    <date month="December" year="2026"/>
+    <workgroup>Network Modeling</workgroup>
+    <keyword>immutable flag</keyword>
+    <keyword>system configuration</keyword>
+    <abstract>
+      <t>This document defines a mechanism to formally document an existing behavior, implemented by servers of YANG-driven network management protocols (e.g., the Network Configuration Protocol (NETCONF) and RESTCONF), on the immutability of some system-provided nodes, using a YANG metadata annotation called "immutable" to flag which nodes are immutable.</t>
+      <t>Clients may use "immutable" annotations provided by the server to know beforehand why certain otherwise valid configuration requests will cause the server to return an error.</t>
+      <t>The immutable flag is descriptive, documenting an existing behavior, not prescriptive, dictating server behaviors.</t>
+      <t>This document updates RFCs 8040 and 8526.</t>
+    </abstract>
+  </front>
+</reference>
