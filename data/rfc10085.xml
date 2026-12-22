@@ -1,0 +1,24 @@
+<reference anchor="RFC10085" target="https://www.rfc-editor.org/info/rfc10085">
+  <front>
+    <title>BGP Flow Specification Redirect-to-IP Action</title>
+    <seriesInfo name="DOI" value="10.17487/RFC10085"/>
+    <seriesInfo name="RFC" value="10085"/>
+    <author initials="J." surname="Haas" fullname="J. Haas"/>
+    <author initials="W." surname="Henderickx" fullname="W. Henderickx"/>
+    <author initials="A." surname="Simpson" fullname="A. Simpson"/>
+    <author>
+      <organization>RFC Publisher</organization>
+    </author>
+    <author>
+      <organization>RFC Series</organization>
+    </author>
+    <date month="December" year="2026"/>
+    <workgroup>Inter-Domain Routing</workgroup>
+    <keyword>bgp</keyword>
+    <keyword>flowspec</keyword>
+    <abstract>
+      <t>RFC 8955 defines an extension to BGP that allows for the dissemination of traffic Flow Specifications. The primary application for many network operators is the distribution of traffic filtering actions for Distributed Denial-of-Service (DDoS) mitigation. RFC 8955 also defines a redirect-to-VRF (Virtual Routing and Forwarding) action for policy-based forwarding. This mechanism can be difficult to use, particularly in networks without Layer 3 VPN infrastructure.</t>
+      <t>This document defines a new redirect-to-IP Flow Specification action that provides a simpler method of policy-based forwarding. The details of the action, including the IPv4 or IPv6 target address, are encoded in newly defined BGP extended communities (see RFC 4360).</t>
+    </abstract>
+  </front>
+</reference>

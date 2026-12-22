@@ -1,0 +1,29 @@
+<reference anchor="RFC10101" target="https://www.rfc-editor.org/info/rfc10101">
+  <front>
+    <title>Virtual Private Network (VPN) Prefix Outbound Route Filter (ORF) for BGP-4</title>
+    <seriesInfo name="DOI" value="10.17487/RFC10101"/>
+    <seriesInfo name="RFC" value="10101"/>
+    <author initials="W." surname="Wang" fullname="W. Wang"/>
+    <author initials="A." surname="Wang" fullname="A. Wang"/>
+    <author initials="H." surname="Wang" fullname="H. Wang"/>
+    <author initials="G." surname="Mishra" fullname="G. Mishra"/>
+    <author initials="J." surname="Dong" fullname="J. Dong"/>
+    <author>
+      <organization>RFC Publisher</organization>
+    </author>
+    <author>
+      <organization>RFC Series</organization>
+    </author>
+    <date month="December" year="2026"/>
+    <workgroup>Inter-Domain Routing</workgroup>
+    <keyword>VPN Prefix ORF</keyword>
+    <keyword>VPN Prefix Quota</keyword>
+    <keyword>Intra-Domain</keyword>
+    <keyword>Sender</keyword>
+    <keyword>Receiver</keyword>
+    <keyword>VPN Prefix ORF Encoding</keyword>
+    <abstract>
+      <t>This document defines an experimental specification for a new type of Outbound Route Filter (ORF), known as the Virtual Private Network (VPN) Prefix ORF. The VPN Prefix ORF mechanism is applicable when VPN routes from different VPN Routing and Forwarding (VRF) instances are exchanged through a single shared Border Gateway Protocol (BGP) session. The purpose of the VPN Prefix ORF mechanism is to control the overload of VPN routes based on Route Distinguisher (RD), Route Target (RT), and other necessary routing information. This mechanism is applicable to intra-domain scenarios.</t>
+    </abstract>
+  </front>
+</reference>

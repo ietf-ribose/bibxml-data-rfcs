@@ -1,0 +1,28 @@
+<reference anchor="RFC10093" target="https://www.rfc-editor.org/info/rfc10093">
+  <front>
+    <title>BGP Next Hop-Dependent Characteristics Attribute</title>
+    <seriesInfo name="DOI" value="10.17487/RFC10093"/>
+    <seriesInfo name="RFC" value="10093"/>
+    <author initials="B." surname="Decraene" fullname="B. Decraene" role="editor"/>
+    <author initials="K." surname="Kompella" fullname="K. Kompella"/>
+    <author initials="S." surname="Krier" fullname="S. Krier"/>
+    <author initials="S." surname="Mohanty" fullname="S. Mohanty"/>
+    <author initials="J." surname="Scudder" fullname="J. Scudder" role="editor"/>
+    <author initials="K." surname="Wang" fullname="K. Wang"/>
+    <author initials="B." surname="Wen" fullname="B. Wen"/>
+    <author>
+      <organization>RFC Publisher</organization>
+    </author>
+    <author>
+      <organization>RFC Series</organization>
+    </author>
+    <date month="December" year="2026"/>
+    <workgroup>Inter-Domain Routing</workgroup>
+    <keyword>bgp</keyword>
+    <keyword>nhc</keyword>
+    <abstract>
+      <t>RFC 5492 allows a BGP speaker to advertise its capabilities to a peer. When a route is propagated beyond the immediate peer, it is useful to allow certain characteristics to be conveyed further. In particular, it is useful to advertise forwarding-plane features.</t>
+      <t>This specification defines a BGP transitive attribute to carry such information: the Next Hop-Dependent Characteristics Attribute (NHC). Unlike the capabilities defined by RFC 5492, the characteristics conveyed in the NHC apply solely to the routes advertised by the BGP UPDATE that contains the particular NHC.</t>
+    </abstract>
+  </front>
+</reference>

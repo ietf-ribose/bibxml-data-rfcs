@@ -1,0 +1,41 @@
+<reference anchor="RFC10092" target="https://www.rfc-editor.org/info/rfc10092">
+  <front>
+    <title>OAuth Identity and Authorization Chaining Across Domains</title>
+    <seriesInfo name="DOI" value="10.17487/RFC10092"/>
+    <seriesInfo name="RFC" value="10092"/>
+    <author initials="A." surname="Schwenkschuster" fullname="A. Schwenkschuster"/>
+    <author initials="P." surname="Kasselman" fullname="P. Kasselman"/>
+    <author initials="K." surname="Burgin" fullname="K. Burgin"/>
+    <author initials="M." surname="Jenkins" fullname="M. Jenkins"/>
+    <author initials="B." surname="Campbell" fullname="B. Campbell"/>
+    <author initials="A." surname="Parecki" fullname="A. Parecki"/>
+    <author>
+      <organization>RFC Publisher</organization>
+    </author>
+    <author>
+      <organization>RFC Series</organization>
+    </author>
+    <date month="December" year="2026"/>
+    <workgroup>Web Authorization Protocol</workgroup>
+    <keyword>token exchange</keyword>
+    <keyword>JWT authorization grant</keyword>
+    <keyword>assertion</keyword>
+    <keyword>cross-domain</keyword>
+    <keyword>trust domain</keyword>
+    <keyword>identity chaining</keyword>
+    <keyword>authorization chaining</keyword>
+    <keyword>claims transcription</keyword>
+    <keyword>workload identity</keyword>
+    <abstract>
+      <t>This specification describes a mechanism for preserving identity and
+   authorization information across trust domains that use the OAuth 2.0
+   Framework.  A JSON Web Token (JWT) authorization grant, obtained
+   through an intra-domain OAuth 2.0 Token Exchange, facilitates the
+   cross-domain acquisition of an access token.  The relevant identity
+   and authorization information is chained throughout the flow by being
+   conveyed in the respective artifacts exchanged at each step of the
+   process.  Chaining across multiple domains is achieved by using the
+   same protocol every time a trust domain boundary is crossed.</t>
+    </abstract>
+  </front>
+</reference>
