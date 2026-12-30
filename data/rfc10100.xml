@@ -1,0 +1,43 @@
+<reference anchor="RFC10100" target="https://www.rfc-editor.org/info/rfc10100">
+  <front>
+    <title>Token Status List (TSL)</title>
+    <seriesInfo name="DOI" value="10.17487/RFC10100"/>
+    <seriesInfo name="RFC" value="10100"/>
+    <author initials="T." surname="Looker" fullname="T. Looker"/>
+    <author initials="P." surname="Bastian" fullname="P. Bastian"/>
+    <author initials="C." surname="Bormann" fullname="C. Bormann"/>
+    <author>
+      <organization>RFC Publisher</organization>
+    </author>
+    <author>
+      <organization>RFC Series</organization>
+    </author>
+    <date month="December" year="2026"/>
+    <workgroup>Web Authorization Protocol</workgroup>
+    <keyword>revocation</keyword>
+    <keyword>suspension</keyword>
+    <keyword>credential status</keyword>
+    <keyword>token status</keyword>
+    <keyword>status mechanism</keyword>
+    <keyword>Status List Token</keyword>
+    <keyword>Referenced Token</keyword>
+    <keyword>compressed bit array</keyword>
+    <keyword>JSON Web Token</keyword>
+    <keyword>JWT</keyword>
+    <keyword>CBOR Web Token</keyword>
+    <keyword>CWT</keyword>
+    <keyword>SD-JWT</keyword>
+    <keyword>SD-JWT VC</keyword>
+    <keyword>ISO mdoc</keyword>
+    <keyword>mdoc</keyword>
+    <keyword>mDL</keyword>
+    <keyword>JOSE</keyword>
+    <keyword>COSE</keyword>
+    <keyword>OAuth</keyword>
+    <keyword>digital credentials</keyword>
+    <keyword>verifiable credentials</keyword>
+    <abstract>
+      <t>This specification defines a status mechanism called Token Status List (TSL), along with data structures and processing rules for representing the status of tokens secured by JSON Object Signing and Encryption (JOSE) or CBOR Object Signing and Encryption (COSE), such as JSON Web Tokens (JWTs), Selective Disclosure JWTs (SD-JWTs), CBOR Web Tokens (CWTs), Selective Disclosure CBOR Web Tokens (SD-CWTs), and ISO mdoc. It also defines an extension point and registries for future status mechanisms.</t>
+    </abstract>
+  </front>
+</reference>
