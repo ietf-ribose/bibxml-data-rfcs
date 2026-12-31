@@ -1,0 +1,27 @@
+<reference anchor="RFC10025" target="https://www.rfc-editor.org/info/rfc10025">
+  <front>
+    <title>Cookies: HTTP State Management Mechanism</title>
+    <seriesInfo name="DOI" value="10.17487/RFC10025"/>
+    <seriesInfo name="RFC" value="10025"/>
+    <author initials="S." surname="Bingler" fullname="S. Bingler" role="editor"/>
+    <author initials="M." surname="West" fullname="M. West" role="editor"/>
+    <author initials="J." surname="Wilander" fullname="J. Wilander" role="editor"/>
+    <author>
+      <organization>RFC Publisher</organization>
+    </author>
+    <author>
+      <organization>RFC Series</organization>
+    </author>
+    <date month="December" year="2026"/>
+    <workgroup>HTTP</workgroup>
+    <keyword>cookie</keyword>
+    <keyword>set-cookie</keyword>
+    <keyword>cookie2</keyword>
+    <keyword>set-cookie2</keyword>
+    <keyword>auth</keyword>
+    <keyword>authentication</keyword>
+    <abstract>
+      <t>This document defines the HTTP "Cookie" and "Set-Cookie" header fields. These header fields can be used by HTTP servers to store state (called cookies) at HTTP user agents, letting the servers maintain a stateful session over the mostly stateless HTTP protocol. Although cookies have many historical flaws that degrade their security and privacy, the "Cookie" and "Set-Cookie" header fields are widely used on the Internet. This document obsoletes RFC 6265.</t>
+    </abstract>
+  </front>
+</reference>
